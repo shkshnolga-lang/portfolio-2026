@@ -1,6 +1,6 @@
 'use strict';
 // Add your URL here (for example a Telegram link or mailto: address).
-const CONTACT_URL = '';
+const CONTACT_URL = 'https://t.me/frensismac';
 const contact = document.querySelector('.contact');
 if(CONTACT_URL.trim()) contact.href=CONTACT_URL.trim();
 else contact.addEventListener('click',e=>e.preventDefault());
